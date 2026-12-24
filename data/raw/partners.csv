@@ -1,0 +1,8 @@
+partner_id,partner_name,market,method,currency,settlement_days,fee_pct,fee_fixed_minor
+P01,SG cards acquirer,SG,Cards,SGD,2,1.8,10
+P02,SG PayNow,SG,PayNow,SGD,1,0.3,0
+P03,MY FPX bank transfer,MY,FPX,MYR,1,0.0,100
+P04,ID e-wallet,ID,E-wallet,IDR,2,1.5,0
+P05,TH PromptPay,TH,PromptPay,THB,1,0.8,0
+P06,AU cards acquirer,AU,Cards,AUD,2,1.5,30
+P07,JP konbini,JP,Konbini,JPY,5,2.0,120
